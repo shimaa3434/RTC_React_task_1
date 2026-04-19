@@ -1,0 +1,139 @@
+.service-item {
+    flex-direction: column;
+    overflow: hidden;
+    border-radius: 14px;
+    background: var(--dark);
+    box-shadow: 0 10px 40px rgba(37, 37, 37, 0.1);
+    transition: box-shadow 0.4s ease, transform 0.4s ease;
+}
+
+.service-item:hover {
+    box-shadow: 0 18px 48px rgba(37, 37, 37, 0.16);
+    transform: translateY(-6px);
+}
+
+.service-item .bg-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+    transition: transform 0.55s ease;
+}
+
+.service-item:hover .bg-img {
+    transform: scale(1.07);
+}
+
+.service-item .service-text {
+    position: relative;
+    z-index: 1;
+    flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 400px;
+    margin: 1.1rem;
+    width: calc(100% - 2.2rem);
+    padding: 2.25rem 1.75rem !important;
+    background: rgba(248, 248, 248, 0.94);
+    border-radius: 10px;
+    border: 1px solid rgba(183, 141, 101, 0.12);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+    transition: background 0.45s ease, border-color 0.45s ease, box-shadow 0.45s ease;
+}
+
+.service-item:hover .service-text {
+    background: rgba(0, 0, 0, 0.78);
+    border-color: rgba(183, 141, 101, 0.35);
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+}
+
+.service-item .service-item-icon {
+    width: 72px;
+    height: 72px;
+    object-fit: contain;
+    transition: transform 0.35s ease, filter 0.35s ease;
+    filter: drop-shadow(0 6px 14px rgba(37, 37, 37, 0.12));
+}
+
+.service-item:hover .service-item-icon {
+    transform: scale(1.06);
+    filter: drop-shadow(0 4px 12px rgba(0, 0, 0, 0.35)) brightness(1.15);
+}
+
+.service-item .service-text h3 {
+    color: var(--dark);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    transition: color 0.35s ease;
+}
+
+.service-item:hover .service-text h3 {
+    color: #FFFFFF;
+}
+
+.service-item .service-text p {
+    color: #5c5c5c;
+    line-height: 1.75;
+    max-width: 32ch;
+    margin-left: auto;
+    margin-right: auto;
+    transition: color 0.35s ease;
+}
+
+.service-item:hover .service-text p {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.service-item .btn {
+    width: auto;
+    max-width: 100%;
+    min-height: 44px;
+    padding: 0.5rem 1.1rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    color: var(--dark);
+    background: #FFFFFF;
+    white-space: nowrap;
+    overflow: visible;
+    border-radius: 999px;
+    border: 2px solid rgba(183, 141, 101, 0.35);
+    transition: color 0.35s ease, background 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease;
+    box-shadow: 0 4px 14px rgba(37, 37, 37, 0.08);
+    text-decoration: none;
+}
+
+.service-item .btn .fa {
+    flex-shrink: 0;
+    margin: 0 !important;
+}
+
+.service-item .btn .service-btn-label {
+    display: inline-block;
+    max-width: none;
+    opacity: 1;
+    overflow: visible;
+    margin-inline-start: 0;
+    font-weight: 500;
+}
+
+.service-item .btn:hover {
+    color: var(--primary);
+    border-color: var(--primary);
+}
+
+.service-item:hover .btn {
+    color: var(--dark);
+    background: #FFFFFF;
+    border-color: rgba(255, 255, 255, 0.45);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+.service-item:hover .btn .text-primary {
+    color: var(--primary) !important;
+}

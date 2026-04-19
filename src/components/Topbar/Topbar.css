@@ -1,0 +1,87 @@
+.site-topbar {
+    background: linear-gradient(180deg, #2d2d2d 0%, #1a1a1a 100%);
+    border-bottom: 1px solid rgba(183, 141, 101, 0.28);
+    font-size: 0.875rem;
+}
+
+.site-topbar__inner {
+    width: 100%;
+    min-height: 46px;
+}
+
+.site-topbar__start {
+    justify-content: flex-start;
+}
+
+.site-topbar__end {
+    justify-content: flex-end;
+}
+
+.site-topbar .topbar-link--phone {
+    font-weight: 600;
+}
+
+.site-topbar .topbar-social-group {
+    padding: 0.25rem 0.35rem;
+    border-radius: 12px;
+    background: rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.site-topbar .topbar-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: rgba(255, 255, 255, 0.9);
+    text-decoration: none;
+    padding: 0.35rem 0.5rem;
+    border-radius: 6px;
+    transition: color 0.25s ease, background 0.25s ease;
+}
+
+.site-topbar .topbar-link:hover {
+    color: #fff;
+    background: rgba(183, 141, 101, 0.18);
+}
+
+.site-topbar .topbar-link--muted {
+    color: rgba(255, 255, 255, 0.65);
+    padding: 0.25rem 0.4rem;
+}
+
+.site-topbar .topbar-link--muted:hover {
+    color: var(--primary);
+    background: transparent;
+}
+
+.site-topbar .topbar-link__icon {
+    color: var(--primary);
+    font-size: 0.95em;
+}
+
+.site-topbar .topbar-sep {
+    width: 1px;
+    height: 16px;
+    background: rgba(255, 255, 255, 0.22);
+    margin-inline: 0.1rem;
+    align-self: center;
+}
+
+.site-topbar .topbar-dot {
+    color: rgba(255, 255, 255, 0.35);
+    user-select: none;
+}
+
+.site-topbar .topbar-social-btn {
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    color: rgba(255, 255, 255, 0.88);
+    border-radius: 8px;
+    transition: color 0.2s ease, background 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.site-topbar .topbar-social-btn:hover {
+    color: #fff;
+    background: var(--primary);
+    border-color: var(--primary);
+    transform: translateY(-1px);
+}

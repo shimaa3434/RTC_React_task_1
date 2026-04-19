@@ -1,0 +1,33 @@
+.section-title {
+    color: var(--primary);
+    font-weight: 600;
+    letter-spacing: 5px;
+    text-transform: uppercase;
+}
+.feature-img {
+    position: relative;
+    height: 100%;
+    min-height: 400px;
+}
+
+.feature-img img{
+    position: absolute;
+    width: 60%;
+    height: 80%;
+    object-fit: cover;
+}
+
+.feature-img img:last-child {
+    margin: 20% 30% 0 40%;
+}
+
+.feature-img::before {
+    position: absolute;
+    content: "";
+    width: 60%;
+    height: 80%;
+    top: 10%;
+    left: 20%;
+    border: 5px solid var(--primary);
+    z-index: -1;
+}
